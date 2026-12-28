@@ -1,0 +1,6 @@
+{
+  "name": "A Museum of Us",
+  "description": "Create a personalized 10-room interactive digital gift with a petal name reveal, cupid arrow, scratch-off photo gallery, sealed love letter, voice note, and keepsake card.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
